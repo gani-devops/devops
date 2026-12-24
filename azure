@@ -1,0 +1,12 @@
+ec2-user
+(sudo -i) or (sudo su -) is go to a root user
+(exit)or(ctrl+d) is use to logout
+clear is use to clear the screen
+uname -r version
+uname -a complate information
+uptime running time
+who connected people
+hostname get the command
+hostnamectl set-hostname <name> to give your name
+(hostname -i)or (ip route) or(ifconfig)or (ip addr) to get the ip address
+which user we are right now (whoami)
